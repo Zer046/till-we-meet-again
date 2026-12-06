@@ -1,0 +1,101 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Till we meet again</title><style>*{box-sizing:border-box}body{margin:0;background:#b1a46f;color:#472e20;font:17px Georgia,serif}header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:20px 3vw;background:#f5e6c8;border-bottom:3px double #684c34}a{color:inherit}.brand{font-size:clamp(24px,2.6vw,44px);font-style:italic;white-space:nowrap;text-decoration:none}nav{display:flex;align-items:stretch;flex-wrap:wrap}nav a,button{display:inline-block;color:inherit;font:inherit;background:none;border:0;padding:9px;text-decoration:none}nav>div,nav>a{border:1px solid #987555;border-radius:4px}nav a:hover,button:hover,[aria-current=page]{background:#824b34;color:#fff4df}nav>div{position:relative}button{cursor:pointer;padding-left:1px}.sub{position:absolute;top:100%;left:0;min-width:100%;background:#f5e6c8;border:1px solid #987555}.scene{position:relative}.scene img{width:100%;display:block}.scene svg{position:absolute;inset:0;width:100%;height:100%}polygon{fill:transparent;transition:fill .15s}.scene a:hover polygon,.scene a:focus polygon{fill:#ffe1a22c;stroke:#fff1cb;stroke-width:4}article{margin:clamp(16px,3vh,32px) auto;width:80%;background:#f5e6c8;padding:clamp(10px,1.1vw,18px);border:1px solid #866345;box-shadow:5px 6px #57452e30}h1{font-weight:500;font-size:clamp(32px,5vw,66px);margin:.5em 0}.crumb{font-style:italic}.crumb>a[href="#home"]{font-size:22px}.folder{display:inline-block;padding:15px 25px;border:1px solid #94704f;background:#e8d5af}@media(max-width:960px){header{align-items:flex-start;flex-direction:column;gap:10px;padding:14px}nav{font-size:15px}}header{min-height:clamp(110px,17dvh,165px);padding:14px 3vw;gap:16px}.brand{font-weight:700}.brand small{display:block;font:600 clamp(11px,1vw,15px) Georgia;letter-spacing:.08em;margin-top:6px}nav{gap:clamp(6px,.9vw,16px)}nav>div,nav>a{border:3px solid #745435;border-radius:6px}nav a{padding:8px clamp(6px,.7vw,14px)}.sub{top:100%;border-radius:4px;box-shadow:0 5px 12px #35241038}.sub a{display:block}body:has(.scene:not([hidden])){height:100dvh;display:flex;flex-direction:column}body:has(.scene:not([hidden])) main{flex:1;min-height:0;position:relative;background:#adab74;overflow:hidden}.scene{position:absolute;width:min(100%,calc((100dvh - var(--head,140px))*2));aspect-ratio:2;bottom:0;left:50%;transform:translateX(-50%);overflow:hidden}.scene>.desk,.scene canvas{position:absolute;width:100%;height:auto;bottom:0;left:0}.object{position:absolute;width:1px;height:1px;overflow:hidden}.object img{display:none}@media(max-width:960px){header{justify-content:center;align-items:flex-start;gap:10px}nav{gap:5px}nav a{padding:5px 7px}}@media(max-aspect-ratio:1/1){.scene{bottom:50%;transform:translate(-50%,50%)}}</style><style>
+nav{font-size:clamp(19px,1.45vw,26px);gap:clamp(8px,.9vw,18px)}
+nav a{padding:.46em .62em}
+header{min-height:0;flex-direction:row;align-items:center;justify-content:space-between;padding:clamp(8px,1.6vh,20px) 2vw}
+body:has(.scene:not([hidden])) header{position:absolute;inset:0 0 auto;min-height:min(12vh,6.7vw)}
+body:has(.scene:not([hidden])) main{height:100dvh}
+.scene{width:min(100vw,177.77778dvh);aspect-ratio:16/9;left:50%;bottom:50%;transform:translate(-50%,50%)}
+@media(max-width:1250px),(max-height:600px){header{gap:10px}.brand{font-size:clamp(19px,2.2vw,28px)}nav{flex-wrap:nowrap;max-width:100%;font-size:19px}nav a{white-space:nowrap;padding:.3em .45em}body:has(.scene:not([hidden])) header{min-height:0}}
+@media(max-width:1100px){header{display:block}nav{overflow-x:auto;padding-bottom:4px}nav .sub{position:fixed;top:auto;left:2vw;min-width:0}.brand{display:inline-block;margin-bottom:6px}.brand small{display:inline;margin-left:10px}}
+@media(max-aspect-ratio:1/1){.scene{bottom:50%}}
+@media(max-height:620px) and (min-aspect-ratio:1/1){header{display:flex;padding:3px 1vw}.brand small{display:none}.brand{margin:0}nav{padding:0}}
+</style><style>
+header,body:has(.scene:not([hidden])) header{min-height:clamp(100px,15vh,164px);display:flex;align-items:center;padding-block:12px}
+.brand{display:flex;flex-direction:column;justify-content:center;line-height:1.08;margin:0}.brand small{display:block;margin:5px 0 0;line-height:1.15}
+nav{align-items:stretch;font-size:clamp(17px,1.25vw,23px);padding-block:0}
+nav>a,nav>div>a,.sub a{display:flex;align-items:center;justify-content:center;line-height:1.15}nav>div>a{height:100%}
+.lamp-overlay{position:fixed;z-index:3;pointer-events:none;width:min(100vw,177.77778dvh);aspect-ratio:16/9;left:50%;top:50%;transform:translate(-50%,-50%);display:none}.lamp-overlay img{display:block;width:20.83333333%}body:has(.scene:not([hidden])) .lamp-overlay{display:block}
+@media(max-width:1100px){header,body:has(.scene:not([hidden])) header{flex-direction:column;justify-content:center;align-items:stretch;gap:8px}.brand{align-self:flex-start}nav{font-size:17px}}@media(max-height:620px) and (min-aspect-ratio:1/1){header,body:has(.scene:not([hidden])) header{flex-direction:row;align-items:center;min-height:15vh;padding-block:4px}.brand small{font-size:10px}}
+</style><style>
+.scene,.lamp-overlay{width:100vw;aspect-ratio:16/9;top:auto;bottom:max(0px,calc((100dvh - 56.25vw)/2));left:0;transform:none}
+</style><style>.scene{transform:none;z-index:auto}.scene>.scene-lamp{position:absolute;z-index:3;top:3%;left:1.6%;width:19.1666666667%;height:auto;pointer-events:none}</style><style>article h1{font-size:clamp(30px,3.65vw,46px)}article h1[tabindex="-1"]:focus{outline:none}article:has(>.team[hidden])>.folder+.folder{margin-block-start:1rem}article .folder{font-size:calc(clamp(19px,1.7vw,24px) + 3pt);padding:0;border:0;background:transparent}</style><style>.brand{font-size:clamp(30px,3.15vw,55px);margin-inline-start:clamp(6px,.8vw,16px);transform:translate(8px,-4px)}@media(max-height:620px) and (orientation:landscape){.brand{font-size:clamp(24px,2.8vw,37px)}}</style><style>.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,3vw,36px)}.team img{width:100%;height:auto;display:block}.team h2{font-size:clamp(19px,2.2vw,30px);margin:16px 0 8px}.team ul{padding-left:1.15em;margin:0;font-size:clamp(18px,1.5vw,20px);line-height:1.6}</style><style>.team section{display:flex;flex-direction:column;min-width:0}.team ul{margin-bottom:18px}.team .dev-site{align-self:flex-start;margin-top:auto;padding:9px 14px;border:2px solid #745435;border-radius:5px;background:#e8d5af;text-decoration:none}.dev-site:hover,.dev-site:focus-visible{background:#824b34;color:#fff4df}</style><style>article{--original-content-width:calc(min(90vw, 900px) - 2 * clamp(28px, 6vw, 84px) - 2px)}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,var(--original-content-width)) minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start}
+article>.crumb,article>h1{grid-column:1;min-width:0;overflow-wrap:break-word}article>.crumb{grid-row:1}article>h1{grid-row:2}
+article>.team,article>.folder{grid-column:2;grid-row:1 / span 2;align-self:start;margin:0}article>.team{width:100%}article>.folder{justify-self:center}
+@media(max-width:1150px){article{display:block}article>.team{width:min(100%,var(--original-content-width));margin-inline:auto}article>.folder{display:table;margin-inline:auto}article>h1{margin-block:.25em}}</style><style>article:has(>.team[hidden]){display:block}article:has(>.team[hidden])>h1{text-align:center}article:has(>.team[hidden])>.folder{display:table;margin:0 auto}</style><style>html{overflow-y:scroll;overflow-x:clip}header,body:has(.scene:not([hidden])) header{position:fixed;inset:0 0 auto;min-height:clamp(100px,15vh,164px)}body:has(article:not(.size-reference):not([hidden])) main{padding-top:var(--head,120px);display:flow-root}@media(max-height:620px) and (min-aspect-ratio:1/1){header,body:has(.scene:not([hidden])) header{min-height:15vh}}</style><style>article.size-reference{position:absolute;inset:0 auto auto 0;margin:0;visibility:hidden;pointer-events:none}main:has(.scene:not([hidden])) .size-reference{display:none}</style><style>.pillars{max-width:68ch;margin:2rem auto;text-align:left;font-size:clamp(17px,1.4vw,20px);line-height:1.6}.pillars h2{font-size:1.35em;line-height:1.25}.pillars section+section{margin-top:2em}.pillars p{margin:.65em 0}</style><header><a class=brand href="#home">Till we meet again</a><nav aria-label="Project sections"><div><a href="#design-documents">Design Documents</a><div class=sub id=sub hidden><a href="#game-pillars">Game Pillars</a><a href="#game-overview">Game Overview</a><a href="#gameplay">Gameplay</a></div></div><a href="#vertical-slice">Vertical Slice</a><a href="#weekly-plan">Weekly Plan</a><a href="#art-assets">Art Assets</a><a href="#builds-versions">Builds / Versions</a><a href="#about-us">About us</a></nav></header><main><div class=scene><img class="scene-lamp" alt="" aria-hidden="true" src="assets/image-00.png"><img class=desk src="assets/image-01.jpeg" alt="An illustrated writing desk"><canvas width="1920" height="1080" aria-hidden="true"></canvas><a class="object" href="#design-documents" aria-label="design documents"><img src="assets/image-02.png" alt=""></a><a class="object" href="#builds-versions" aria-label="builds versions"><img src="assets/image-03.png" alt=""></a><a class="object" href="#vertical-slice" aria-label="vertical slice"><img src="assets/image-04.png" alt=""></a><a class="object" href="#art-assets" aria-label="art assets"><img src="assets/image-05.png" alt=""></a><a class="object" href="#weekly-plan" aria-label="weekly plan"><img src="assets/image-06.png" alt=""></a></div><article hidden><div class=crumb><a href="#home">Home</a><span hidden> / <a href="#design-documents">Design Documents</a></span></div><h1 tabindex="-1"></h1><a class=folder href="#game-pillars">Game Pillars</a><a class="folder overview-link" href="#game-overview" hidden>Game Overview</a><a class="folder gameplay-link" href="#gameplay" hidden>Gameplay</a><div class="pillars" hidden>
+<section><h2>1. World Switching as the Core Puzzle Mechanic</h2>
+<p>The game is built around a central mechanic that allows players to switch between two parallel worlds: Reality and Memory.</p>
+<p>The two worlds contain different environmental structures, platforms, obstacles and interpretations of objects. Players must observe and understand the relationship between these worlds to discover alternative routes and overcome challenges.</p></section>
+<section><h2>2. No Combat, Statistics, or Skill Trees</h2>
+<p>The gameplay experience focuses entirely on environmental exploration, spatial reasoning, puzzle-solving and platforming.</p>
+<p>Challenges are designed around understanding the environment and applying existing mechanics creatively.</p>
+<p>This design approach reduces unnecessary complexity and allows players to concentrate on discovery, experimentation and immersion.</p></section>
+<section><h2>3. Environmental and Fragmented Storytelling</h2>
+<p>The narrative is communicated primarily through environmental storytelling, visual symbolism, collectible items and changes between the two worlds. The game avoids lengthy dialogue, extensive written exposition and non-interactive cinematic sequences.</p>
+<p>The game aims to provide clear gameplay objectives while leaving room for ambiguity and personal interpretation within its narrative.</p></section>
+</div><div class="pillars overview" hidden>
+<section><h2>Genre</h2><p>Narrative 2D Puzzle Platformer with Role-playing Elements.</p></section>
+<section><h2>Pitch</h2>
+<p>You play as a girl who is the sole survivor of a natural disaster in her hometown.</p>
+<p>She keeps writing letters to the people she lost, hoping to keep their memories alive and ease the guilt she feels about surviving.</p>
+<p>As you switch between reality and her memories, you solve environmental puzzles, uncover the stories behind her letters, and help her find a way forward.</p></section>
+<section><h2>Essential Experience</h2><p>Our game is designed to help the protagonist move past the grief of losing her friends, while reminding players that saying goodbye is never the end, forgetting is.</p></section>
+<section><h2>Target Audience</h2><ul>
+<li><strong>Explorers</strong>: Curiosity and discovery.</li>
+<li><strong>Achievers</strong>: Puzzle-solving and completion.</li>
+<li><strong>Hardcore Platformer Players</strong>: Challenging jumps, precise timing and mechanical mastery.</li>
+<li><strong>Narrative-driven Players</strong>: Emotional connection and storytelling.</li>
+<li>Fans of atmospheric, non-combat indie games.</li>
+</ul></section></div><div class="pillars gameplay" hidden>
+<section><h2>Gameloop</h2><img style="display:block;width:100%;height:auto" alt="Gameplay loop with an optional item collection and story branch" src="assets/image-07.webp"></section>
+<section><h2>Core Mechanics</h2>
+<p><strong>(1) Movement:</strong> Players move horizontally through a 2D environment, exploring the town and interacting with its surroundings.</p>
+<p><strong>(2) Jumping:</strong> Players jump between platforms to overcome gaps, obstacles and differences in elevation.</p>
+<p><strong>(3) World Switching:</strong> Players can switch between two versions of the same environment.</p>
+<h3>Reality World</h3><p>The physical remains of the town after the disaster. Buildings are damaged, pathways are broken and familiar places have become empty.</p>
+<h3>Memory World</h3><p>The town as remembered by the protagonist. Objects, places and moments associated with her loved ones appear within this world.</p>
+<p>The player's position and movement are preserved when switching between worlds.</p>
+<p>Players can switch while standing, moving or jumping.</p>
+<p><strong>(4) Memory Objects:</strong> Objects associated with the protagonist's friends and family appear throughout the memory world. These objects serve both mechanical and narrative purposes. They may become platforms, bridges or other structures that help the protagonist navigate the environment.</p>
+<p><strong>(5) Failure and Recovery:</strong> There is no health system. If players fall or fail a platforming challenge, they return to a nearby checkpoint and can immediately try again.</p></section>
+<section><h2>Controls</h2><img style="display:block;width:100%;height:auto" alt="PC keyboard and Switch controller inputs for movement, jumping, world switching, restarting and pausing" src="assets/image-08.webp"></section>
+<section><h2>Level Design</h2><img style="display:block;width:100%;height:auto" alt="Level 1 and Level 2 sketches showing platforms, player paths and collectible objects across both worlds" src="assets/image-09.webp"></section></div><div class="team" hidden><section><img alt="Misty" src="assets/image-10.jpeg"><h2>Misty (Siqi Zhang)</h2><ul><li>Level Design</li><li>Mechanic Design</li><li>Implementation</li><li>Coding</li></ul><a class="dev-site" href="https://sites.wsagames.com/sz3c23/" target="_blank" rel="noopener">Misty&rsquo;s Development Site</a></section><section><img alt="Swan" src="assets/image-11.jpeg"><h2>Swan (Xuan Zeng)</h2><ul><li>Narrative</li><li>Character Arts</li><li>Environment Arts</li><li>Animation</li></ul><a class="dev-site" href="https://sites.wsagames.com/xz16u24/" target="_blank" rel="noopener">Swan&rsquo;s Development Site</a></section></div></article></main><script>const titles={"design-documents":"Design Documents","vertical-slice":"Vertical Slice","weekly-plan":"Weekly Plan","art-assets":"Art Assets","builds-versions":"Builds / Versions","about-us":"About us","game-pillars":"Game Pillars","game-overview":"Game Overview","gameplay":"Gameplay"};const q=s=>document.querySelector(s),sub=q('#sub'),parent=sub.parentElement,trigger=parent.querySelector('a');function menu(open){sub.hidden=!open;trigger.setAttribute('aria-expanded',open)}parent.onmouseenter=()=>menu(true);parent.onmouseleave=()=>menu(false);parent.onfocusin=()=>menu(true);parent.onfocusout=e=>{if(!parent.contains(e.relatedTarget))menu(false)};parent.onkeydown=e=>{if(e.key==='Escape'){trigger.focus();menu(false)}};new ResizeObserver(()=>document.body.style.setProperty('--head',q('header').offsetHeight+'px')).observe(q('header'));
+const scene=q('.scene'),canvas=q('canvas'),ctx=canvas.getContext('2d'),links=[...scene.querySelectorAll('.object')];
+let active=null;
+function highlight(link){
+ active=link;ctx.clearRect(0,0,1920,1080);
+ if(!link)return;
+ const img=link.querySelector('img');if(!img.complete||!img.naturalWidth)return;
+ const mask=document.createElement('canvas');mask.width=1920;mask.height=1080;
+ const m=mask.getContext('2d');m.drawImage(img,0,0,1920,1080);
+ m.globalCompositeOperation='source-in';m.fillStyle='#ffedbe';m.fillRect(0,0,1920,1080);
+ for(let i=0;i<24;i++){const angle=i*Math.PI/12;ctx.drawImage(mask,4*Math.cos(angle),4*Math.sin(angle))}
+ ctx.globalCompositeOperation='destination-out';ctx.drawImage(img,0,0,1920,1080);ctx.globalCompositeOperation='source-over';
+}
+const masks=new Map();
+function hit(event){
+ const rect=canvas.getBoundingClientRect(),x=Math.floor((event.clientX-rect.left)/rect.width*1920),y=Math.floor((event.clientY-rect.top)/rect.height*1080);
+ if(x<0||y<0||x>=1920||y>=1080)return null;
+ return links.find(link=>masks.get(link)?.[(y*1920+x)*4+3]>48)||null;
+}
+for(const link of links){
+ const img=link.querySelector('img');
+ function prepare(){const c=document.createElement('canvas');c.width=1920;c.height=1080;const m=c.getContext('2d');m.drawImage(img,0,0,1920,1080);masks.set(link,m.getImageData(0,0,1920,1080).data)}
+ if(img.complete&&img.naturalWidth)prepare();else img.onload=prepare;
+ link.onfocus=()=>highlight(link);link.onblur=()=>highlight(null);
+}
+canvas.onpointermove=e=>{const link=hit(e);canvas.style.cursor=link?'pointer':'default';if(link!==active)highlight(link)};
+canvas.onpointerleave=()=>highlight(null);canvas.onclick=e=>{const link=hit(e);if(link)location.hash=link.hash};function render(){const id=location.hash.slice(1),title=titles[id];menu(false);q('.scene').hidden=!!title;q('article').hidden=!title;q('h1').textContent=title||'';q('.team').hidden=id!=='about-us';q('.folder').hidden=id!=='design-documents';q('.pillars').hidden=id!=='game-pillars';q('.overview-link').hidden=id!=='design-documents';q('.overview').hidden=id!=='game-overview';q('.gameplay-link').hidden=id!=='design-documents';q('.gameplay').hidden=id!=='gameplay';q('.crumb span').hidden=!['game-pillars','game-overview','gameplay'].includes(id);document.title=title?title+' · Till we meet again':'Till we meet again';document.querySelectorAll('nav a').forEach(a=>{a.removeAttribute('aria-current');if(a.hash===location.hash)a.setAttribute('aria-current','page')});window.scrollTo(0,0);if(title)q('h1').focus({preventScroll:true})}const detailPanel=q('article');
+const sizeReference=detailPanel.cloneNode(true);
+sizeReference.hidden=false;
+sizeReference.classList.add('size-reference');
+sizeReference.setAttribute('aria-hidden','true');
+sizeReference.inert=true;
+sizeReference.querySelector('h1').textContent=titles['about-us'];
+sizeReference.querySelector('.team').hidden=false;
+sizeReference.querySelector('.folder').hidden=true;
+sizeReference.querySelector('.crumb span').hidden=true;
+detailPanel.after(sizeReference);
+new ResizeObserver(()=>{
+ detailPanel.style.minHeight=sizeReference.getBoundingClientRect().height+'px';
+}).observe(sizeReference);
+onhashchange=render;render()</script><style>[hidden]{display:none!important}</style></html>
